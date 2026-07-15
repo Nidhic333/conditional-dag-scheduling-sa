@@ -1,0 +1,9 @@
+[project]
+name = "cond-dag-sa"
+version = "0.1.0"
+description = "Conditional DAG scheduling framework with simulated annealing optimization."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
